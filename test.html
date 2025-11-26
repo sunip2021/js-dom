@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Event Listeners</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: linear-gradient(to bottom, #1e2a3a, #263544);
+      color: white;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      min-height: 100vh;
+    }
+
+    h1 {
+      margin-top: 40px;
+      font-size: 2.5rem;
+      text-align: center;
+    }
+
+    .container {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 40px;
+      margin-top: 60px;
+      flex-wrap: wrap;
+    }
+
+    .boxes {
+      border: 2px solid #8a8f99;
+      border-radius: 10px;
+      width: 200px;
+      height: 250px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      background: transparent;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .boxes:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 6px 15px rgba(0, 0, 0, 0.4);
+    }
+
+    .boxes h2 {
+      margin-bottom: 20px;
+      font-size: 1.3rem;
+      font-weight: normal;
+    }
+
+    .boxes button {
+      border: 1px solid #8a8f99;
+      background: transparent;
+      padding: 8px 16px;
+      border-radius: 5px;
+      color: white;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: background 0.3s ease, color 0.3s ease;
+    }
+
+    .boxes button:hover {
+      background: white;
+      color: #263544;
+    }
+  </style>
+</head>
+<body>
+  <h1>Event Listeners</h1>
+
+  <div class="container box-1">
+    <div class="boxes">
+      <h2>Example 1</h2>
+      <button class="btn-1">Enter</button>
+    </div>
+
+    <div class="boxes box-2">
+      <h2>Example 2</h2>
+      <button class="btn-2">Enter</button>
+    </div>
+
+    <div class="boxes box-3">
+      <h2>Example 3</h2>
+      <button class="btn-4">Enter</button>
+    </div>
+  </div>
+  <script src="app3.js"></script>
+</body>
+</html>

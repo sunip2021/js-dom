@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Master DOM Manipulation</title>
+</head>
+
+<body>
+  <div class="container">
+    <h1 id="main-heading">
+      Favourite Movie Franchise
+    </h1>
+    <!--space between-->
+    <ul>
+      <li class="list-items">The Matrix</li>
+      <li class="list-items">Star Wars</li>
+      <li class="list-items">Harry Potter</li>
+      <li class="list-items">Lord of The Rings</li>
+      <li class="list-items">Marvel</li>
+    </ul>
+  </div>
+  
+  <script src="app1.js"></script>
+  <script src="app2.js"></script>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(to bottom, #1c2833, #34495e);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    .container {
+      background-color: #1f2d3d;
+      padding: 30px;
+      border-radius: 15px;
+      border: 2px solid #fff;
+      text-align: center;
+      width: 300px;
+    }
+
+    #main-heading {
+      color: white;
+      font-size: 20px;
+      margin-bottom: 20px;
+    }
+
+    ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    .list-items {
+      background-color: white;
+      color: #333;
+      margin: 10px 0;
+      padding: 10px;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+
+    .list-items:hover {
+      background-color: #e0e0e0;
+    }
+  </style>
+</body>
+
+</html>
