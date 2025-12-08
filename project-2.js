@@ -1,0 +1,19 @@
+let openBtn=document.getElementById('open-button');
+let closeBtn=document.getElementById('close-btn')
+let modalContainer=document.getElementById('modal-container');
+//event listeners
+openBtn.addEventListener('click',function(){
+    modalContainer.style.display='block';
+});
+closeBtn.addEventListener('click',function(){
+    modalContainer.style.display='none';
+});
+window.addEventListener('click',function(e){
+    console.log(e.target);
+    
+    if(e.target===modalContainer) {
+        modalContainer.style.display='none';
+    }
+})
+
+
